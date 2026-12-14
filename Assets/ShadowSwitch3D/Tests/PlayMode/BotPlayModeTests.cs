@@ -98,7 +98,6 @@ namespace ShadowSwitch3D.Tests
                 yield return null;
             }
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
-            
             var r = new Result
             {
                 Level = settings.difficulty.ToString(),
