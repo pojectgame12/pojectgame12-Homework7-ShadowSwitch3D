@@ -1,0 +1,7 @@
+{
+  "name": "ShadowSwitch3D.Tests",
+  "references": ["ShadowSwitch3D.Runtime"],
+  "includePlatforms": ["Editor"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

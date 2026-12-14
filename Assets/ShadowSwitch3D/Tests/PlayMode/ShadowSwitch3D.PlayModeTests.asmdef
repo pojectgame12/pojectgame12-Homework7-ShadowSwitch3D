@@ -1,0 +1,6 @@
+{
+  "name": "ShadowSwitch3D.PlayModeTests",
+  "references": ["ShadowSwitch3D.Runtime", "Unity.InputSystem"],
+  "optionalUnityReferences": ["TestAssemblies"],
+  "autoReferenced": false
+}

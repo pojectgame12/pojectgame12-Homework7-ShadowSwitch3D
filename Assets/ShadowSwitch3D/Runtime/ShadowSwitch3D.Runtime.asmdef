@@ -1,0 +1,6 @@
+{
+  "name": "ShadowSwitch3D.Runtime",
+  "rootNamespace": "ShadowSwitch3D",
+  "references": ["Unity.InputSystem"],
+  "autoReferenced": true
+}

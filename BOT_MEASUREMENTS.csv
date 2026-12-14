@@ -1,0 +1,19 @@
+level,bot,parameter,candidate,outcome,seconds,crystals,required,recoveries,bridge_activations,obstacles,warden_speed,detection,aim_tolerance,seed
+Tutorial,Simple,Baseline,0.00,Won,7.83,1,1,0,1,0,0.00,0.00,20.00,62
+Tutorial,Advanced,Baseline,0.00,Won,7.83,1,1,0,1,0,0.00,0.00,20.00,62
+Easy,Simple,Baseline,0.00,Won,10.35,2,2,0,1,2,2.00,4.00,16.00,62
+Easy,Advanced,Baseline,0.00,Won,10.30,2,2,0,1,2,2.00,4.00,16.00,62
+Medium,Simple,Baseline,0.00,Won,10.35,3,3,0,1,4,3.00,7.00,12.00,62
+Medium,Advanced,Baseline,0.00,Won,10.35,3,3,0,1,4,3.00,7.00,12.00,62
+Hard,Simple,Baseline,0.00,Won,10.39,3,3,0,1,6,3.80,9.00,8.00,62
+Hard,Advanced,Baseline,0.00,Won,10.40,3,3,0,1,6,3.80,9.00,8.00,62
+Medium,Advanced,Warden speed,2.00,Won,10.35,3,3,0,1,4,2.00,7.00,12.00,62
+Medium,Advanced,Warden speed,3.80,Won,10.35,3,3,0,1,4,3.80,7.00,12.00,62
+Medium,Advanced,Detection radius,4.00,Won,10.35,3,3,0,1,4,3.00,4.00,12.00,62
+Medium,Advanced,Detection radius,9.00,Won,10.35,3,3,0,1,4,3.00,9.00,12.00,62
+Medium,Advanced,Obstacle count,2.00,Won,10.35,3,3,0,1,2,3.00,7.00,12.00,62
+Medium,Advanced,Obstacle count,6.00,Won,10.35,3,3,0,1,6,3.00,7.00,12.00,62
+Medium,Advanced,Aim tolerance,8.00,Won,10.39,3,3,0,1,4,3.00,7.00,8.00,62
+Medium,Advanced,Aim tolerance,16.00,Won,10.30,3,3,0,1,4,3.00,7.00,16.00,62
+Medium,Advanced,Crystal count,2.00,Won,10.35,2,2,0,1,4,3.00,7.00,12.00,62
+Medium,Advanced,Crystal count,3.00,Won,10.35,3,3,0,1,4,3.00,7.00,12.00,62
