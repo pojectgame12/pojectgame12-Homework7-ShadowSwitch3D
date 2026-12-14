@@ -98,10 +98,26 @@ namespace ShadowSwitch3D.Tests
                 yield return null;
             }
             InputSystem.QueueStateEvent(keyboard, new KeyboardState());
-            var r = new Result { Level = settings.difficulty.ToString(), Bot = name, Parameter = parameter, Candidate = candidate,
-                Outcome = won ? "Won" : recoveries >= RecoveryBudget ? "Recovery budget exceeded" : "Time budget exceeded", Seconds = Time.time - start,
-                Crystals = collected, Required = world.RequiredCrystals, Recoveries = recoveries, BridgeActivations = bridges, Obstacles = world.Obstacles.Length,
-                Speed = settings.enemySpeed, Detection = settings.detection, Angle = settings.aimTolerance, Seed = world.Seed };
+            
+            var r = new Result
+            {
+                Level = settings.difficulty.ToString(),
+                Bot = name,
+                Parameter = parameter,
+                Candidate = candidate,
+                Outcome = won ? "Won" : recoveries >= RecoveryBudget ? "Recovery budget exceeded" : "Time budget exceeded",
+                Seconds = Time.time - start,
+                Crystals = collected,
+                Required = world.RequiredCrystals,
+                Recoveries = recoveries,
+                BridgeActivations = bridges,
+                Obstacles = world.Obstacles.Length,
+                Speed = settings.enemySpeed,
+                Detection = settings.detection,
+                Angle = settings.aimTolerance,
+                Seed = world.Seed
+            };
+
             Assert.That(collected, Is.EqualTo(world.Mission.Collected));
             Assert.That(recoveries, Is.EqualTo(world.Mission.Recoveries));
             Assert.That(won, Is.EqualTo(world.Mission.Won));
